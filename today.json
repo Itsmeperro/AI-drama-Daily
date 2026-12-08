@@ -1,65 +1,65 @@
 {
- "built_utc": "2026-12-08T00:30:00+00:00",
+ "built_utc": "2026-12-08T22:21:46+00:00",
  "stories": [
   {
-   "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang\u2019s Return",
-   "source": "Yahoo Finance",
+   "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement",
+   "source": "Press Gazette",
+   "score": 13,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5"
+  },
+  {
+   "title": "New York Times sues Elon Musk's SpaceX, accuses AI chatbot Grok of copyright infringement",
+   "source": "Fox News",
+   "score": 12,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1lJN3d5SFBUUDQxN21vM2s0N1AzWnNFOF9lWkdNYlVUVngyMmFNZXhUcUdKRm1QMEkwWVJrNWZFWlhhcDE0c25tWkt2aFFCR2t0MGRUVUdfdS14OFV0TW1sZm1PTUpQTWNNa3M4RWFUMzRVRmhxbjRtbjNLREhBVTl6cnlXaDhMLVZjdDV6OEZrckN5T1JLLWJWSGUyREZpMzF1X2FyMnlDR1pUU1IyZ05GNNIBuAFBVV95cUxNZ2p3OHFpR2ZzWHlqSGRxZGxDdTFKbkN6NUozVzg1Sk02bE9aT3RhVDdmcDBIVWd3cjJNc2JQTi1kcGQ5TGV6d0VYQURHYWgzNHBkRUdhOGlpT1FsVWtLa0JuaVpzaGd6ZDBxMThJMzh1UFY1cUNDZHlTNVA1QnM1RGtIc0dYX1FwczUwQ2xCSG15VFhIS0JrVURKWWQ1MVJFUXprN3c5VUlZSmlONHNQNmdGU0p5N0s3?oc=5"
+  },
+  {
+   "title": "Apple accused of scanning physical books for AI training in US copyright lawsuit",
+   "source": "The Bookseller",
+   "score": 12,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY25qRVJWcmRtRmVseHNMRWdueWIzYWdlYk1oNlpSZjhmZGx3enlfallZOEJqUXNUMjBqdWw0TWh1VG4tRnFEZzBFd3poSERaR3ROV3VEYWs4UmNpOEV2Rk9QeUp5ZVo1V1hRNHF3ZEItTHN1NkkzMGhrNE8xeXRpM0pKbnJDcW0zSEgzRzR5MUhVV1BpWnhrTmhJc0JCT2JJMjVxVjA5VGhwbnE5NkJrX2kya25pUQ?oc=5"
+  },
+  {
+   "title": "CPI | Denny\u2019s Faces Antitrust Lawsuit Over AI-Driven Menu Pricing",
+   "source": "PYMNTS.com",
+   "score": 9,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTdEMy10NnJkQlhydFhtU3dyZEQxaFp3NnE3ODZkRmsyS1JqS3FfNTdFNmxzTks4VmViaW9yZS1vb2RDaV9sVncxVGh1d3pReXFRLXBxRVBKT19BS2JseGRVWC1YS3pSRDQ2eE9ETHVjbDdlemREdGFzU3BCX1BDMktmM25McENUM1pvSS1ueGFMQ3NzS1FN?oc=5"
+  },
+  {
+   "title": "Nvidia board sued over CEO Jensen Huang reinstatement amid China intelligence allegations",
+   "source": "The Independent",
+   "score": 9,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUs3TTktN1JVeUFWVzZGY0ZQd3lfaXFCUENGYjMzelNNeXFDYy1XMzVXbjNKNFJZNmVxeEIxQWxjbFZyOHhLMWJxSFlPWGVhZk5oSk9GWDZFNTNnWmN5bDBtUFdKQ25sazdNeGlKYlFVWGFzUEhtZ3VuUEVVT1ZRNzBtZF9mUVZYZzNUbkQtVnV5a1ZzcTJwbXVlV0JlQmR6R0JhLUVn?oc=5"
+  },
+  {
+   "title": "N.Y. Times sues AI unit at Musk\u2019s SpaceX over alleged copyright violations",
+   "source": "The Washington Post",
    "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEZER0xUVEViRG1sZFZqZ015NU81RkdBWTV1LXRnRTNpOURRRnRTTHY1QnVoVXBWN24tQzBTSWdRQVJjR0RjR2hLYnN6cjBLendaNnhENkpwMTdmeExOd050TFl1LU5INHAzYnpTc0tYVDhXS1habGlNQll4VnRmQjJZSF9rN0tSNFV3eUh5YWk5dXhwVVNYRmh3bnAxLTg?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFFVYkZYZmJDazBYNGVpdkI2X1FyWXREV09sanRDSHVyZ2V4MEowRDJFMmQ4Q01saXF1RDlWVmdDWjJaVzlMZjQwMmpvX2R2bXVoS25rREhtNWtHNnozWGRnZTQ3VW92WFl0aVRfUlZHZGxXM1RhY2s5WDF0RWpXck80SHZ4aGZ2ZlIyMVZNTXlqREVVVmstTjc4bWg5QjZZci1vSTFHaEtlZzhkbjBsVlVtaXhZLXg0S2JCTA?oc=5"
   },
   {
-   "title": "Indie Artist Sues AI Music Generator Udio for Copyright",
-   "source": "Wisevoter",
+   "title": "The New York Times is suing SpaceX's AI division, alleging copyright infringement",
+   "source": "Yahoo Tech",
    "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0pjUTdENFpVZUhOUjJENjJ3RVo3MFBGVTUzRzBKam5XU0twRWQ4TmgtTFNjUnFzamtkZGlCb0plaFg4MUVWZUQxSjZCdTd2cU9abmh1MndPVmV5end2QWREa2ZRVHczNEV4Z3ZTd2p2S2I5Y3Q4SFhpMU1qWGRfVjRlaUpvT280Ymc?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQllFSl9DT09LWVRsQl9iXzcySS12RW1NUlpKczF2UE5qR2JTcERGeHFWcksxVU5KVkNZMXllV3JpSEhZSUtCWjRHVWVhLVJyRkhTVkw3b1RVTTZtam9PTFRTSVVXaHotUnRtV1N0NFI3LU5jWnMwalVXc2d1UkN1VFVYb0xGamhsSEM1a1ZrbDFuWEdEdGtCVjdXWG81ekF5eFE2UnhzbTRQV09JMUFIZWxtbk04RmhFWlQ2SWZWZ2J6a25mUUNRSk9qOTNmWkVHYUtmMHAyaGYwZw?oc=5"
   },
   {
-   "title": "Fortnite Infinite skins controversy: player backlash over generative AI and the response from Epic Games' CEO",
-   "source": "KarloBag.eu",
+   "title": "Grok Copyright Lawsuit: New York Times Says Musk's AI Copied Articles",
+   "source": "Baller Alert",
    "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWgxZUg3dlpwblV6aDYwZ3ZmdWZNbjJfVTlqX0RxbEVPMEtLRW95Wnh3aWlMczd1cDlSQThHbTV4Z3h1Vmt1M2d0aVhkaEZ2TzNTOEc4QUJUcFJXS0ktV2lFOUpWY2JpTmJXTkk3REp0aDJrMmxkbXFZem9kQUItS3Zac2ZSZDBJRjU1WUVhZVIxZEstZi1ScFpNX2JBMGFKRjFPeHU3YlNHbmxXNlREYTdzWk5nQS1vc3BCYm5R?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3J1UWM1QmEzN3B4M3VHMjF1ZDJUMEVpeWtQeWdPdmJMMUt4c3c3ajhMQlY4bGpOX3RuSW9sajZGelA4SVBqNUtmc2FrZHV4M0dFUGtXMEtjUVY4QXN0M0pSTXdrX1RGZ0pPMlppZ1prS3ZJSUdTUUh3V2xlNzhjcW9hUl9XQQ?oc=5"
   },
   {
-   "title": "Former student accused of using AI to create deepfake images of Goffstown students",
-   "source": "WMUR",
-   "score": 7,
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BUkk2WjVXUDZ2ZEs1Q3dadmVUUkZyaWRuT1RZWHQzaDBkODRUZ243ckNCSWliZHh4OTFCWXBzVUI3V3c0N1N3MExuMEtTNGllNGFWRFY3eGxzZlVnSExXMEJDZ2ZRRHJTbkZpTmRsOXBab1hrRXc?oc=5"
+   "title": "New York Times sues SpaceX AI for copyright infringement",
+   "source": "The San Joaquin Valley Sun",
+   "score": 8,
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnJWeDdsc3JSR3Z2VjZuTUdzQVRZUUYzQ2Y0Zl8xUkcwVnFIWko4N0Fmb3VzbXR2S1E1ck9PUVlyeGMyT2loN3V0RG1CelM0XzlEMGd0UzhiTHJhZzQ3UFFBU3VfcEttXzdSZ3BvQ0ZQRkpBZFYxQzJ0UjBkdTFkTndtaW1yV28?oc=5"
   },
   {
-   "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
-   "source": "Yahoo! Finance Canada",
-   "score": 7,
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlpqLUo1R2N1ekhFZWg1QlFmU2NLWlh2enhjQkhhOE4tMG5IdHpmclZ4SHJWd29TV2xHZkRJZHY3N244WHZxMXYyRE5VNHdXcVZUd2Z4TlVVWnpNUVpUNXRWNUl2bnlGeVRSdTV4d0FDY1I5X0drTi1MeVZDenZFTlpLT1JxcUJNU3R3YVln?oc=5"
-  },
-  {
-   "title": "EU ban on sexualised AI deepfake apps takes effect",
-   "source": "Yahoo",
-   "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdUl3Z3pTNjFJNWI4aHBmNXg5ODlsMkR6Ri1NTjVVZnJqNTFpUWp5VzZSUVk2NC0zVWpzTW84akN5NGpJQTl5aU55Xzd2M1dFNzNUQ1pPbTdoMHBHdG1xYzE2Nzd3OGpaNHJHNnozMW5uMUpmaFNtQTByNTJLRk1pSDI1RDR2YldjaHZpOVZhMA?oc=5"
-  },
-  {
-   "title": "Harry Potter publisher Bloomsbury receives initial $9.3M payout from Anthropic's record copyright settlement",
-   "source": "MLQ.ai",
-   "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWRnNUNTZnkyM0dqTnA0RVlpLVg4UVNVVnE0OTB5MlBLOTVIcW1VOWFOT2h1QTZqNW9IUlBEMmlNX1o1N3JkNFl6XzhHZVVnbkZNSHN5cHA4YS13RzJtUG5CUmRtYl91a1A2QUh4Z1QzTmRieHFRQzU2SkNtMEJYcWVQMk1MT0tIX0JERE54LURnSDVLUUZKd3pKMkF3WURFMTZ5SDEtUjZmVmxES095STItdVh5Wl95dkVtcHpTMUtYTEQy?oc=5"
-  },
-  {
-   "title": "Bloomsbury Anthropic AI Copyright Settlement: \u00a37.2 million payout",
-   "source": "El-Balad.com",
-   "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1USjRJOUZmR0RxQzhzYXpGb3hUcWFnc21wdGVqNFBTNXhSTERyOHhhRW9vM2tOdWw5T0RvcGlINWZJQjVCX2VqSg?oc=5"
-  },
-  {
-   "title": "Bloomsbury Receives First Payment in Anthropic Copyright Settlement",
-   "source": "Unite.AI",
-   "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDZzZ29aUkQ0N1IyREZudFVjeTBxbkh6NG40ZHpLbTVmTzVtemxXZWRnU3lZNDhGMkVHZUVIU2RFNEFxMTc5T1FKOWNObnVKdktNRGVNT0p1NjhwaTlFN0xUazk3YlFRTExCOXU1RlJza3d0emVzMnBkZzZfXzBZcVpaZVFYSWRKRzVxem84RDlrQWc?oc=5"
-  },
-  {
-   "title": "Harry Potter publisher Bloomsbury receives \u00a37.2m from Anthropic in AI copyright settlement",
-   "source": "AOL.com",
-   "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFp0eWxOLUZyNTctdFRBRTFhVkk5WFNnMWN1Y1dlc0lzb0kzYlhsdlFKUHJwZGUxaHBfTDZJLWExSC0yRTNkSUhUY0RNWG9lWllaaVZocEF4Z3JEY2NmSmhnVWpBeHNjRHo5aHFuRHN1NEh1dXNsWEc1cXRCYzl3aFhia0FVX0xmd3d3VHk5RQ?oc=5"
+   "title": "New York Times Sues Elon Musk\u2019s SpaceX Over Grok AI, Alleging Copyright Infringement",
+   "source": "Variety",
+   "score": 8,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1lhVWN0WnJQOG8zX2dUVU13dWpoM1lPb3l0Znh3bnhGQTFuVXVGZ3JQRlMxSkRMN1U4SUh2M2VNNDk0aGRGemNoTEVoZnhpTzVLbGNUdzNIOFE0UzVNdU0wMUZYU005WWlXcG9VZlYyUDhrYzZmNTU5NGF4T2lEY1BJZ0loNkdNNGhzbXlrODU4WFRHUnVIbWR3?oc=5"
   }
  ]
 }
