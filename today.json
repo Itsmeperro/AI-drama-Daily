@@ -1,6 +1,18 @@
 {
- "built_utc": "2026-12-08T22:21:46+00:00",
+ "built_utc": "2026-12-10T01:28:45+00:00",
  "stories": [
+  {
+   "title": "Denny\u2019s accused of using AI tool to fix prices in antitrust lawsuit",
+   "source": "Nation\u2019s Restaurant News",
+   "score": 13,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmlnWGVWQkpvZUNJSFcxTGZrVzltdEdRRUxoM1NuR2V4blB0WjBIbXI0d29wWWVlZDBwRVNSRHpwbmVqZko2NXhxenBUM0F6V3hmVkNDN3YyREY3SHpYVnFleEF0VmhuMHNTN1hpTWZpN252Zm1zYlNKNzBkQ0pfTU5ybnV1X0ZqYXM4aWtfbU0xeDBuTFF1cG9iLUluU3VKeDNr?oc=5"
+  },
+  {
+   "title": "Grok Copyright Lawsuit: New York Times Sues SpaceX AI Unit Over Paywalled Articles, Stripped Notices",
+   "source": "Tech Times",
+   "score": 13,
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYUlWdVlYQ2NsdHY1Z1ctaWJ4X2ZGdWhfQWJZbUVKZi1za3VBU1ozRmdrUVQxMjJuanZTcS04aUMxblpIUTl6Z0N4dlV6WWxUMXhmak1PSWJ6eTJDbzVJUDBsYWlFVHdjbFpHcG5rTnRuVjVQd0hpNnBJT2ZjZ0pJTDJLWU9OT29zSnIzV21fLXNWaVJXVXRVdXh2Nk1UZ1pxZndhT2RjUmNaV3BuX293Z29XLXRIUi13dlpHYTZTdjFKRVFjaW5qLTBNcDlONlk1Q05NS2EzcUctOUVqcldjVTN6TFpORnR5?oc=5"
+  },
   {
    "title": "Who's suing AI and who's signing latest: NYT sues Elon Musk's SpaceXSI for copyright infringement",
    "source": "Press Gazette",
@@ -26,40 +38,28 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTdEMy10NnJkQlhydFhtU3dyZEQxaFp3NnE3ODZkRmsyS1JqS3FfNTdFNmxzTks4VmViaW9yZS1vb2RDaV9sVncxVGh1d3pReXFRLXBxRVBKT19BS2JseGRVWC1YS3pSRDQ2eE9ETHVjbDdlemREdGFzU3BCX1BDMktmM25McENUM1pvSS1ueGFMQ3NzS1FN?oc=5"
   },
   {
-   "title": "Nvidia board sued over CEO Jensen Huang reinstatement amid China intelligence allegations",
-   "source": "The Independent",
-   "score": 9,
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUs3TTktN1JVeUFWVzZGY0ZQd3lfaXFCUENGYjMzelNNeXFDYy1XMzVXbjNKNFJZNmVxeEIxQWxjbFZyOHhLMWJxSFlPWGVhZk5oSk9GWDZFNTNnWmN5bDBtUFdKQ25sazdNeGlKYlFVWGFzUEhtZ3VuUEVVT1ZRNzBtZF9mUVZYZzNUbkQtVnV5a1ZzcTJwbXVlV0JlQmR6R0JhLUVn?oc=5"
+   "title": "Meta Faces UK Antitrust Investigation Over Blocking Third-Party AI Agents From WhatsApp",
+   "source": "Engadget",
+   "score": 8,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcFZsN0liTkl3V3RsQ2FTbThDcFVjaFB0STJtc0l1THdqWnNSbWFhR0RjY1BCNEJRM2pidm0xaWRhTWNxR2k0MEwwdnVVeUdRc1VfOTlTZkNISGtIYm1lVlh2Y1ByNlExdjdIOHVwOE01dVNCdlBkdkgtU2JMQlJzZHVpNFlyWjFzbEk2TnZQbkZ2ekRxcmtJa1I1aW4xSEc2aDRCOERDam9xNUV0UU5WcjlYVW9ndC1Bczg1ZTJB?oc=5"
   },
   {
-   "title": "N.Y. Times sues AI unit at Musk\u2019s SpaceX over alleged copyright violations",
-   "source": "The Washington Post",
+   "title": "New York Times Sues SpaceX Over Grok AI Copyright Claims",
+   "source": "TechRepublic",
    "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFFVYkZYZmJDazBYNGVpdkI2X1FyWXREV09sanRDSHVyZ2V4MEowRDJFMmQ4Q01saXF1RDlWVmdDWjJaVzlMZjQwMmpvX2R2bXVoS25rREhtNWtHNnozWGRnZTQ3VW92WFl0aVRfUlZHZGxXM1RhY2s5WDF0RWpXck80SHZ4aGZ2ZlIyMVZNTXlqREVVVmstTjc4bWg5QjZZci1vSTFHaEtlZzhkbjBsVlVtaXhZLXg0S2JCTA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcERVOHZxWjUzc0ZYT0lTR1FvVkRVVTlTUmR5TGFnSy1rNWRHNjNFM0lMbm94QjBBbG5EYkJZd1Q1U21JNlQyV2Q2VThfbGZOWHZhb2pTTF9QekY0YXVKR3lXSEJXSHVZc0Q2S0U0SWVkSFlmd3NBUENXMUlIdm1IaUNERTZ0enRWNEUtX19YWHQ?oc=5"
   },
   {
-   "title": "The New York Times is suing SpaceX's AI division, alleging copyright infringement",
-   "source": "Yahoo Tech",
+   "title": "CPI | Meta Faces UK Antitrust Probe Over Curbs on Rival AI Chatbots",
+   "source": "PYMNTS.com",
    "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQllFSl9DT09LWVRsQl9iXzcySS12RW1NUlpKczF2UE5qR2JTcERGeHFWcksxVU5KVkNZMXllV3JpSEhZSUtCWjRHVWVhLVJyRkhTVkw3b1RVTTZtam9PTFRTSVVXaHotUnRtV1N0NFI3LU5jWnMwalVXc2d1UkN1VFVYb0xGamhsSEM1a1ZrbDFuWEdEdGtCVjdXWG81ekF5eFE2UnhzbTRQV09JMUFIZWxtbk04RmhFWlQ2SWZWZ2J6a25mUUNRSk9qOTNmWkVHYUtmMHAyaGYwZw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1c5UnYxeC1fQXBYYzZTal9aVXkzbnNfRUx1OVZfeVBrQVhrVlJnbVBBSWdBbnpiMW90a3VjMFRDTWlMUTJFem51TVgtd0lZaUIwS2NxVVlxWnc5dnlpby1QaHp2OTZmY2RwVTFBN1JaVno5cDJsYVRNaVp0bjZIdUlxZVhSb2hWNV9yNVZrdGdBQkRmS1YyTGpERQ?oc=5"
   },
   {
-   "title": "Grok Copyright Lawsuit: New York Times Says Musk's AI Copied Articles",
-   "source": "Baller Alert",
+   "title": "New York Times sues Elon Musk\u2019s xAI over alleged copyright infringement",
+   "source": "Indian Television Dot Com",
    "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3J1UWM1QmEzN3B4M3VHMjF1ZDJUMEVpeWtQeWdPdmJMMUt4c3c3ajhMQlY4bGpOX3RuSW9sajZGelA4SVBqNUtmc2FrZHV4M0dFUGtXMEtjUVY4QXN0M0pSTXdrX1RGZ0pPMlppZ1prS3ZJSUdTUUh3V2xlNzhjcW9hUl9XQQ?oc=5"
-  },
-  {
-   "title": "New York Times sues SpaceX AI for copyright infringement",
-   "source": "The San Joaquin Valley Sun",
-   "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnJWeDdsc3JSR3Z2VjZuTUdzQVRZUUYzQ2Y0Zl8xUkcwVnFIWko4N0Fmb3VzbXR2S1E1ck9PUVlyeGMyT2loN3V0RG1CelM0XzlEMGd0UzhiTHJhZzQ3UFFBU3VfcEttXzdSZ3BvQ0ZQRkpBZFYxQzJ0UjBkdTFkTndtaW1yV28?oc=5"
-  },
-  {
-   "title": "New York Times Sues Elon Musk\u2019s SpaceX Over Grok AI, Alleging Copyright Infringement",
-   "source": "Variety",
-   "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1lhVWN0WnJQOG8zX2dUVU13dWpoM1lPb3l0Znh3bnhGQTFuVXVGZ3JQRlMxSkRMN1U4SUh2M2VNNDk0aGRGemNoTEVoZnhpTzVLbGNUdzNIOFE0UzVNdU0wMUZYU005WWlXcG9VZlYyUDhrYzZmNTU5NGF4T2lEY1BJZ0loNkdNNGhzbXlrODU4WFRHUnVIbWR3?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdlI3SDhFWlJQVW1VbWRzNFNVX1VJRU0wU05Ud0xRYzgtMG1Tb2RsQjlIMGh3SC00aGJBcGhvS1lOMWpwYUNJLWhRc0dUTWtkeUQ2SmkxOC1DZ0RFSENqTXhnSFZySVVmUnRKR2ctNGdfUkJENGljeHVwT2llUE5WVng1U29MU3pGeks0bzJjQW05VkNBN1ByZWNLM0RJcjJRNWtkY25jSQ?oc=5"
   }
  ]
 }
