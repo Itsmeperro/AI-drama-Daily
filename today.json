@@ -1,11 +1,29 @@
 {
- "built_utc": "2026-12-14T02:27:08+00:00",
+ "built_utc": "2026-12-15T08:37:45+00:00",
  "stories": [
   {
-   "title": "xAI sues OpenAI: US federal court dismisses lawsuit twice, Dr. Pham Hy Hieu is not a defendant.",
-   "source": "Vietnam.vn",
-   "score": 10,
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1ZUMUNBWXdkczMyU0V3UVlIaTRiOXJQbncycWN5QU9GVExhaXlPRklvN0Jid1MwUzhHX1dNVDlZOGt5NTEzS2RKMEJScXVqbFNjdWZDM1BYMmhROHQya2NxaFd6Z1FoS1NyUEl0NWNleVpLSlB0aUVTdDFtQjRfTXlHMzAtcnZQcEo4cFVMZC1wNDg4ZU5Ba3NLbXhYQTI3SnRRZ2VGNGpNaFpwRTAzanNKUkZfdS0tenc?oc=5"
+   "title": "NVIDIA CEO Jensen Huang Resigns Over Affairs Scandal",
+   "source": "Man of Many",
+   "score": 9,
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CRDM4bXFHWlg0a2tzZFhSTG1OMUM2RVNTaS01YzgyWlItTmltaml0U3hJNWhDSURvekxNcnMwZDYtc3h2SGJFLWV2blNVNk9RR3FZemlzUHp5dlpNTGJvMzFhZ21SSTctUUtCM1hn?oc=5"
+  },
+  {
+   "title": "Meta faces Florida subpoena in widening AI privacy probe",
+   "source": "Traders Union",
+   "score": 8,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDBlcGhxRUJQZHdlMzRXdWpVQ0hmZ3hFa01HNnJYNnZkd3NxRWFIZUh6VjhYZi1MOE4wT2RHRURsbl9iLU9ROFhhT21BYmU4T2N2NG8yRkhzS2pibmdIVXVPVG92MWNfelFtc3NiNVhqUWJTb0ZvUzU2cTJwT3doS2dpeXhoN2lXRGM2Xw?oc=5"
+  },
+  {
+   "title": "Hawley Pushes China Chip Ban Amid Nvidia Scandal",
+   "source": "Newsmax",
+   "score": 8,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2EzeG8zaXFCcHNKVk5RWVgzcm00ZF9laFZrNkU3TnlqcDNOdWtXeDd2WGtEN182NFBJVENHeGJ3UjBYc19wUDZvUTJQdUdjQnFmUXRabWg0OW9CYWwxMW5GQUs4Q0hMbmZ5RURiLUtmeUhzdFo2cU40YUUyUDlOWWJ2SXRkYU56?oc=5"
+  },
+  {
+   "title": "Brazil's antitrust watchdog launches probe into WhatsApp third-party AI restrictions",
+   "source": "Telecompaper",
+   "score": 8,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2M0X3M4dmtpeWlrd1FsakxrTHc2cEpBZXBIbEFhLVVaRUQtWkY5QkRtMm9yQzRETXVDZ0V3el93ZnUwbG92Vk9hVEQycGlNWE1MQkZ6OW93TzNDeUROOVE5Wi1XVHBlbGMweW1BTFVYV1lBWmZ4NjVkQ0kzNkVEOUg1Nlp3OGZwNFpmdm56RTZOVHNJVlBRV0FaQk05ZE5lM3RJaGRtVl9zM1h4OHNSa3FLZ1JqcXU0OXpvVjQtcnRTUzNW?oc=5"
   },
   {
    "title": "Meta Muse AI Hits 874,000 Global Downloads in a Day as UK Launches WhatsApp Antitrust Investigation",
@@ -32,34 +50,16 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41bnF1VDcxTWJlNUtDRGVxRDIzdjRRckNMOXpOMzQzaHZTT1NmYjBuUGdrYU1zWHJxX2Y2VE95dl9jWDRKVVBqc2NIUVl5U2JSbjZkeC1oLUxCZUhBd2dzRUZWaUJpNEk?oc=5"
   },
   {
-   "title": "Lawmakers Expand Nvidia Chip Security Investigation After Huang Hearing",
-   "source": "cwibc.co.id",
+   "title": "OpenAI submits deposition records, web archives in fight over news publishers\u2019 copyright claims",
+   "source": "ETLegalWorld",
    "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wMExZbEdTcEdsR1l3bXBwdGVKR0RhWTg3VWQ2X043ZUpUMTZHTmdpTUczd0ttbWt2SkE2TUJOdGlFbGNnaGRXQmxtaWlfUzFkWG1NWW10SlRkaHJsTl93R01lTm5BZE5MNFRlNGN0alExN3FR?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOWM2WEMyS2k0YUg0d0N2TkZLVEx3cF9JVGJsalBrUEJFMFl0Vm53WDFGTzYtbnNaQno2SE5qVmpVT0hMaDFDd21XeXpCQi1GWHlaWjd6cEV3eU9KdVFPTmNsQlNlZDlqNzdWSkRqX2VocDNjMzlXRkhwbXFKbHBETVVRdl9fWEYwbDc4NGxFb01nbUp0RzZsTmpydG4xSkxZSWkxdFJvVkU4dEo3dUJMekIzMG5hUk5lekhxdVIwWk44S3k1MFRVRW5OWUw5UVA2cVRfODN4VWZXME85ajN3R1ZXMjdkbENXeXhKVVFaMnlJaVJOWmh0SdIB_gFBVV95cUxOT0ZockNtY2M2ZlpWRFByN0I3Q29sODNxUWY2TFhWSUlFTWNRTVdxUlFFclgwdkxMLUk5eW5jV2lXck8wX3RHaWtUNWNKbjFVN0pRdlRVRlBnc2dOQ0dqQzFpaUxPaEEzQjg1WVloRmhtZ290N2pCRndxaTkwQ0F1Y0daY3RrTHpsaVNNajZ3andUTUlzVmM1RGNrOUdKREhJWkpEZnNiZkYtMnA1b1FKSHV3UVVMRWd4d2wySFNKTkxRaDlFLThOV2pnS24zQ2dEM3dIbXQ2ZlpyaTVDNDlZZWtUbEVpZWI3LW8yXzcxM2JXMG96R21ndDMycGxOZw?oc=5"
   },
   {
-   "title": "OpenAI says news publishers\u2019 math doesn\u2019t add up in ChatGPT copyright fight",
-   "source": "The Mercury News",
-   "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWVTc0xPekR0ZExPN0tYS3RpUFg2WExqVTFQNTRQS29Nc1JNOG16dWdsNjlOSF9zdVlDcW4tdUZVVkMyTW5HVy1qc05iQVpoSUctWXhsUHpZYXBhWDdnZEkxZ0xfR0xPeXNQdk9odEJlOHd4TEZ6dGVoZHhMNTZRdU50QUE0QjlVZGpPbTFDaERpOWp1NjNpLUlmeTJMZw?oc=5"
-  },
-  {
-   "title": "Snowflake Sued Over Pirated Books in Arctic AI Training",
-   "source": "openclassactions.com",
+   "title": "Nvidia\u2019s crypto-era GPU lawsuit has a $290 million exit plan",
+   "source": "Digg",
    "score": 5,
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUhBZnliU1Qzdl84ckR2Y0Z0QWNQQkl4a0FSd1lkV3NXWHpVYm1Ra0cxOVd5RXBDNlMyMnNqY05OZm1BZlhDRHZ6NFJCNTBvMFgzcFJvOXFwMm5uNEpuOG5uanJqS2hJblEyZHhoT0c4M05HeFUxRzVsNGtOeWRCTzBraElVMjU2SEh6MG9CT29tMXJ3R0xF?oc=5"
-  },
-  {
-   "title": "Skyhorse Publishing Sues xAI Over Grok Book Training",
-   "source": "openclassactions.com",
-   "score": 5,
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR2lDc2xheDJDaGJYRllZcFhDekh0cUctb1BjaXpWR052RVVKeWI5ZHJSOGhOZ3VQc0EwWk1fSWF0alBhaTNfM2ZrWnBpRjZRbzdlQ1BGR1oxamNyUl9rclRmY0RPMk5sMXRQZ01IUHRQNzRyMkNoWXcyWFlUR1pJRkw5ZW84VnpWWW9JdXA3aXk?oc=5"
-  },
-  {
-   "title": "Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident",
-   "source": "Gizmodo",
-   "score": 5,
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR1BlMWotTVhlMkhxT1dsVU5YT2owdkZYVlRmSE1xWkUxUXJDUVlYWlVrOUc4aV9mUVk0UExDdUNHWjhkcEpmMWZ2R3FiRHlQU1ZGcEw0YXF4MkRNOFZnMy1JdVVZdUdkTlljbjRmWTBqWnRrQVpwTUV3cG5IQUVEQ0NnRXZNX2dSZWZkQjR3?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9CWWtXNWZhdHFXQWF2SU9wQnlIelgwM2VMb3VENkpsNXZUUXZQR1owWVJtT0c4WUxoeGEtMEk3UUFXU0xY?oc=5"
   }
  ]
 }
