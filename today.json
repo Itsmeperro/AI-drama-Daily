@@ -1,11 +1,23 @@
 {
- "built_utc": "2026-12-15T08:37:45+00:00",
+ "built_utc": "2026-12-16T05:01:06+00:00",
  "stories": [
   {
-   "title": "NVIDIA CEO Jensen Huang Resigns Over Affairs Scandal",
-   "source": "Man of Many",
+   "title": "Meta's AI Agent Muse Under Subpoena Investigation in Florida as SMS Access Controversy Escalates",
+   "source": "BigGo Finance",
+   "score": 12,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UX1Z1OTJzQXFXTEhGd3BQVnE1eGhHVGhqSUhObkpyaWRiR3BFRl9aRVc3YS1lZEVYazFPbmhSazU0OWVmR0VYVUFWSUJ1Q0ZrSDFGX205eVpjTmItZEI4Q3hZUmFwOFg0RVJMb0YzTlBNZHJRTGc?oc=5"
+  },
+  {
+   "title": "Michigan sues Meta over AI scam ads, Plymouth festival organizer cited in lawsuit",
+   "source": "WXYZ Channel 7",
+   "score": 10,
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYk5CZVhpeGIxR3BpOEhCWEtNSXdjZVUyZWx6azA3SFBSR2diWTlfUHB5d2lfYTN0RW5peERGY2NDbmdBZUFqcUluSnU1dm9pOGRFSnh2Wm1FRG9rZUxOX3R2TUFPVVp2VXUwMk5FRXlKR25jcU1fOFloSHVyM0c1bGRCS0E4QUdCRm5VcEUwVkYzWVpKSkNqYVlVUUc4VzBfdmFSOEZZLWQ5dw?oc=5"
+  },
+  {
+   "title": "Meta Accused of Using AI to Help Scammers Target Vulnerable Users in New US Lawsuit",
+   "source": "International Business Times UK",
    "score": 9,
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CRDM4bXFHWlg0a2tzZFhSTG1OMUM2RVNTaS01YzgyWlItTmltaml0U3hJNWhDSURvekxNcnMwZDYtc3h2SGJFLWV2blNVNk9RR3FZemlzUHp5dlpNTGJvMzFhZ21SSTctUUtCM1hn?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblI0WDRnQTd0eWZOY0l3bzA2VVFhRjNicGJwNnNUcmRLSkljUDd3UlB5OVBhdDhGUTRBXzlmVk5BUHB2SE9CMF9FbEZDVkNNa2pfRnUwd19iNlU2dXNHTXl5VWNFbTJRX1FvTG5PVjVRMzZnUS1pTXl5d0xNQ3FPTTBn?oc=5"
   },
   {
    "title": "Meta faces Florida subpoena in widening AI privacy probe",
@@ -14,52 +26,40 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDBlcGhxRUJQZHdlMzRXdWpVQ0hmZ3hFa01HNnJYNnZkd3NxRWFIZUh6VjhYZi1MOE4wT2RHRURsbl9iLU9ROFhhT21BYmU4T2N2NG8yRkhzS2pibmdIVXVPVG92MWNfelFtc3NiNVhqUWJTb0ZvUzU2cTJwT3doS2dpeXhoN2lXRGM2Xw?oc=5"
   },
   {
-   "title": "Hawley Pushes China Chip Ban Amid Nvidia Scandal",
-   "source": "Newsmax",
-   "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2EzeG8zaXFCcHNKVk5RWVgzcm00ZF9laFZrNkU3TnlqcDNOdWtXeDd2WGtEN182NFBJVENHeGJ3UjBYc19wUDZvUTJQdUdjQnFmUXRabWg0OW9CYWwxMW5GQUs4Q0hMbmZ5RURiLUtmeUhzdFo2cU40YUUyUDlOWWJ2SXRkYU56?oc=5"
-  },
-  {
-   "title": "Brazil's antitrust watchdog launches probe into WhatsApp third-party AI restrictions",
-   "source": "Telecompaper",
-   "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2M0X3M4dmtpeWlrd1FsakxrTHc2cEpBZXBIbEFhLVVaRUQtWkY5QkRtMm9yQzRETXVDZ0V3el93ZnUwbG92Vk9hVEQycGlNWE1MQkZ6OW93TzNDeUROOVE5Wi1XVHBlbGMweW1BTFVYV1lBWmZ4NjVkQ0kzNkVEOUg1Nlp3OGZwNFpmdm56RTZOVHNJVlBRV0FaQk05ZE5lM3RJaGRtVl9zM1h4OHNSa3FLZ1JqcXU0OXpvVjQtcnRTUzNW?oc=5"
-  },
-  {
-   "title": "Meta Muse AI Hits 874,000 Global Downloads in a Day as UK Launches WhatsApp Antitrust Investigation",
-   "source": "International Business Times UK",
-   "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWhjX1hBWnFIdjVMd0xFSC1PU1hNcEFsYThvY2VPTGFULUlQMmN6S1FtQTBVcVEwbmMtWG1ETXlLN3pJS19XQ1ZVaU5HTDdmWFFfOF94SnloVWFsRmU4RGIwX3IwVWtmQzVzR3l4Zk02SjRSR3hGMlBadTh3VkczRkFtQUZWZlp3NVFF?oc=5"
-  },
-  {
-   "title": "CPI | Blumenthal Seeks Antitrust Probe Into Google\u2019s Education AI Push",
-   "source": "PYMNTS.com",
-   "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVR0VGhqWkZqWXFhd2xnb0dKQXpJYzdWdEQtc0dkcGVmcjNwcTJza20zaXZ6U3ZZU1JhQ2NhV1N3cVF6UmQ1YVZINUwxNnVfNnM3NkJwNDFLR2FzZ0xHRVJhTlFRZlJ3ZmhmNXJoLUtxWkZ6ZGRna0pwMW9kQUNiTHhNdm13ZHZ3ZzdNa1psQ2pwT2pZQnFXNlpRMXNTUQ?oc=5"
-  },
-  {
-   "title": "CPI | Meta Faces UK Antitrust Probe Over WhatsApp AI Restrictions",
-   "source": "PYMNTS.com",
-   "score": 8,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHFJOTgzWWZCV1c1b3NCOWI0aHdqQlJWOEd1WTdEOXNpdVozdm9KZURjZTdkdk9jSzg0bnRmYTNwYS1RekdNbmlfY1FEZFRZSDRiaFVjeXJvMGRVdVNfQ2tlTFRhbzhjWTR0eWd6X1BvbVhONTMxRGVqWmFNTGZoVDZXSGFZWUQ4T1U2X09HZmQwMjJ6ZWVKTg?oc=5"
-  },
-  {
-   "title": "Nvidia Scandal May Draw More Trump Administration Officials Into Senate Hearings",
-   "source": "\u5929\u4e0b\u96dc\u8a8c",
+   "title": "Grace Bowers slams older musicians who use AI in their music after discovering deepfake videos: \u201cIt makes you look extremely out of touch with the younger generations\u201d",
+   "source": "Guitar.com",
    "score": 7,
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41bnF1VDcxTWJlNUtDRGVxRDIzdjRRckNMOXpOMzQzaHZTT1NmYjBuUGdrYU1zWHJxX2Y2VE95dl9jWDRKVVBqc2NIUVl5U2JSbjZkeC1oLUxCZUhBd2dzRUZWaUJpNEk?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKWE9uS1R4N2Fsbi1nU0dLTEtTZjVIbXNBb1ZGYjhqVTU3Tmc1NTBVNU90Qmgwd0xwQlV0QXhQejFmY3JpR2pxTXlFSE9IRkdGSXNqZ1NNNW5ZX2wtOTZpSU55LTVfbVNB?oc=5"
   },
   {
-   "title": "OpenAI submits deposition records, web archives in fight over news publishers\u2019 copyright claims",
-   "source": "ETLegalWorld",
+   "title": "Meta accused of big spending on 'systematic and widespread copyright theft' \u2014 to feed AI models",
+   "source": "Blaze Media",
+   "score": 7,
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnbW5YWk91amhzWVprY2k5LXBMUjBORmNCRjIzV3cta19aX3dLdUd4VWYyZllBNU01V29VU1hUOUlfUHlpNmE4ejR6bk9tQ0pJQTR3Sm9xb050OGVPWnQ4clFMdWVaaDQ?oc=5"
+  },
+  {
+   "title": "Congress Restructures Leadership of the US Copyright Office, With Significant Implications for Copyright and AI Policy",
+   "source": "Beyond the First 100 Days",
    "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOWM2WEMyS2k0YUg0d0N2TkZLVEx3cF9JVGJsalBrUEJFMFl0Vm53WDFGTzYtbnNaQno2SE5qVmpVT0hMaDFDd21XeXpCQi1GWHlaWjd6cEV3eU9KdVFPTmNsQlNlZDlqNzdWSkRqX2VocDNjMzlXRkhwbXFKbHBETVVRdl9fWEYwbDc4NGxFb01nbUp0RzZsTmpydG4xSkxZSWkxdFJvVkU4dEo3dUJMekIzMG5hUk5lekhxdVIwWk44S3k1MFRVRW5OWUw5UVA2cVRfODN4VWZXME85ajN3R1ZXMjdkbENXeXhKVVFaMnlJaVJOWmh0SdIB_gFBVV95cUxOT0ZockNtY2M2ZlpWRFByN0I3Q29sODNxUWY2TFhWSUlFTWNRTVdxUlFFclgwdkxMLUk5eW5jV2lXck8wX3RHaWtUNWNKbjFVN0pRdlRVRlBnc2dOQ0dqQzFpaUxPaEEzQjg1WVloRmhtZ290N2pCRndxaTkwQ0F1Y0daY3RrTHpsaVNNajZ3andUTUlzVmM1RGNrOUdKREhJWkpEZnNiZkYtMnA1b1FKSHV3UVVMRWd4d2wySFNKTkxRaDlFLThOV2pnS24zQ2dEM3dIbXQ2ZlpyaTVDNDlZZWtUbEVpZWI3LW8yXzcxM2JXMG96R21ndDMycGxOZw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ0xaRUY4QWlDOE9uQlI0NDlJWWJoUUFuMi0zSmJERi1JbDU4bVZOZXg1WkdkZnZYRjB6N095VGJ1U1VWVnB0ODlGVHlMdF9NUUpqZU5tZjB2dzJIMFpPYzJsOFo1TktsZ2ZBM18tTzYyVXdhb2trbVJra0l6V3gzN2lLbHhIQ0E0akgyWW83Ql94dlcwNThzUmV1OUFMXzhTd1lSbFNsb0lMODdjLWpROFJobDJOSVhHalRlN296TDZhZ0plM2k5VjREMnlLeG5VTk9veUlOUkpqSUVmRlM4Q2VFV3d3LTQ?oc=5"
   },
   {
-   "title": "Nvidia\u2019s crypto-era GPU lawsuit has a $290 million exit plan",
-   "source": "Digg",
+   "title": "Shape AI, don't let AI shape us: Aussie PM Albanese calls for responsible AI development, warns of public backlash",
+   "source": "ANI News",
+   "score": 6,
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTjVzVkZaXzlRU1BSV1ItRlZJNVBGX1RZUjVWeHBSRkd6bi1NZXRxenhGZnZvV0drSTlLSnRkZE1Cek43bEZHWGZlRmxOUUVUV1pNS0E1Ylp2SGkxdURra1pod2VDY0p6WVhlRGlDNGhVSmJlWGxMakE5amlzWFdjMDJMMWZVMzYtTEREUUR1SHVkRW1iWHdiSUprTWk3Nkswc2NoVE1ENFh2bFpRVEFkTVp1RklHX2lVSWxOWjBuR0E1ekRlTHFwcGNJWmxYWFlPN0NRUFBoS3hOYkg4Sm40TjRpblFxR1JEYWd5YVFGLVMtc3lP?oc=5"
+  },
+  {
+   "title": "Won Lawsuit Without a Lawyer by Using ChatGPT",
+   "source": "news.sbs.co.kr",
    "score": 5,
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9CWWtXNWZhdHFXQWF2SU9wQnlIelgwM2VMb3VENkpsNXZUUXZQR1owWVJtT0c4WUxoeGEtMEk3UUFXU0xY?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrMkhxeFZsOF9jRkRCZXZxR19KeF9lbjNvTVRreG5yWGk1OGJQZkc4YTN5RWw3aHFQYUw3bkFkS1BiaGdPSzRnSVMzaXp4SV9LZUFKNjZySllUaFZSZ2RpbXJKWXQ4SlFxaHA3RlZ3?oc=5"
+  },
+  {
+   "title": "Michigan sues Meta, alleging its AI ad tools help scammers reach victims",
+   "source": "Superpower Daily",
+   "score": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEZfaTk1NVFQZ1QwdUl0TFlrcDNMQUM5S3BKQVlxdGNlUjVzWFUwc2RIYmk5UkJDY3AtMWU1Xy1VZWEyVUQtbUFoUkxIUjNZUlF4cnRRcl83SERIUVdIUUh3a3p4UzZXY1FHakJhUl9MLXZxRnlNeExMbGJTQVZKdVhHUHRHVm5XTXNkMUdRVTJfcnF2YWxJdExBYkVrVEdlQkJLSzc2Q2c?oc=5"
   }
  ]
 }
