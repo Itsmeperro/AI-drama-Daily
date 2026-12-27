@@ -1,11 +1,23 @@
 {
- "built_utc": "2026-12-26T16:50:24+00:00",
+ "built_utc": "2026-12-27T17:21:56+00:00",
  "stories": [
+  {
+   "title": "Anthropic accused of \u2018cyber dictatorship\u2019 as Chinese firms join global backlash over book destruction, AI research curbs",
+   "source": "Global Times",
+   "score": 8,
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LZlREWlFsdnN5TlRHUVNaVUxNRGlkQ1JodC1nNGlESFZNNVlCdHJFM0pEWmUweHpjZ1JINlBsVG5jMkJQMWRnZ2hjbEtpakczWHVzcm9XSnpsaXpRZHdyR1lB?oc=5"
+  },
   {
    "title": "Nvidia CEO Jensen Huang Resigns Amid Allegations of Links Between Former Associate and Chinese Intelligence",
    "source": "DD News",
    "score": 8,
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUW5HR2liNmk1bF9idU5KWFBfMTBIWFZQY3l1cUVNMXA5bWRLelJlcWppblJEUm8zZFB3WEotbklnMFVaZG00Z180NUw4UUg0OHRsZ0dpZmxxWm5iZVpnQjNaZENXand3ZGdiQjUxamhLV0J1bno2dnRrN2RtUjN1REdUZlRid2NldDBqdHRTcjJxd1FTU2kyTC1wc2NlLXlKSDYzc21DQW9NZ21DUWVzMFAta2RjbkxhMFc2V3RFRTh5TXJoUFlhOTYtbkc3dw?oc=5"
+  },
+  {
+   "title": "Pastor Bolaji Controversy: Supporters Allege AI-Generated Videos, Warn Of Ethnic War",
+   "source": "LEADERSHIP Newspapers",
+   "score": 7,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYklyM2QwYmI2MnZwM3p3STJscVBuMHlMUU54ajk0S0lKMnY5TXBJa0s3T0tReDdWZUpnV0tXV0hGNHUtWFRsbXlXZVp6bnJHbktERVM2aUo1VURYNnNTTk5mSlF1RUZ1SnZXSkZSLWhyTjhJczBEN0VLYVBNWkNWSnl0OFgySG5UV0lzM2U0VDVVRzQwSWtLSkI5bWVBM0F6blhjWElTVnU?oc=5"
   },
   {
    "title": "Neuralink\u2019s human implant milestone, Meta\u2019s Dutch sales ban and Nvidia chip controversy: 4 major tech developments",
@@ -20,46 +32,34 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnbW5YWk91amhzWVprY2k5LXBMUjBORmNCRjIzV3cta19aX3dLdUd4VWYyZllBNU01V29VU1hUOUlfUHlpNmE4ejR6bk9tQ0pJQTR3Sm9xb050OGVPWnQ4clFMdWVaaDQ?oc=5"
   },
   {
-   "title": "Pastor Bolaji Controversy: Supporters Allege AI-Generated Videos, Warn Of Ethnic War",
-   "source": "LEADERSHIP Newspapers",
-   "score": 7,
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYklyM2QwYmI2MnZwM3p3STJscVBuMHlMUU54ajk0S0lKMnY5TXBJa0s3T0tReDdWZUpnV0tXV0hGNHUtWFRsbXlXZVp6bnJHbktERVM2aUo1VURYNnNTTk5mSlF1RUZ1SnZXSkZSLWhyTjhJczBEN0VLYVBNWkNWSnl0OFgySG5UV0lzM2U0VDVVRzQwSWtLSkI5bWVBM0F6blhjWElTVnU?oc=5"
-  },
-  {
-   "title": "n8n patches CVE-2026-159204, a secret leak in AI nodes",
-   "source": "Observatorio Blockchain",
-   "score": 7,
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWJQM3huMTBZNlpEQTk0ZTF6YWMyUEVHLThQTUttSkdWNjJOUVBMSEkzdFd4bzVpdWRuSXJ0SFphekJucGNzd1U5MEgtQVlqQk5JbEp3dXk2M2M0MWJtVGFUN3Z1MzltY1VPcWdqSG54cGY5NVNraE90T0E0R0lxYm55WUM1NXBvRjB1YXpZYmR6T25pVG1hZUl5WlVIaFJ4?oc=5"
-  },
-  {
-   "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-   "source": "The Guardian",
-   "score": 7,
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdEE5elZySDhxNGg4STBUYmVULUpHMzRGUi1vSEtRbXF5UVRlVDY1MTBNSV84TlBiWHR3Q2xPc0w2anBxd1ZBaDlVTXpNejRzZ1o3Nmo4eFNDLUZLOFVkSVBqaUNNLWNUUUxkMm5GdW1zR3NxdTdqdmtWRTdKcV9aQkZ4MzhrR3BURk9PS0luRnRCY09xOHZZSmw2UEVtaEdsb2xOWnlKNmNkV2piUGEzalpPS2x2YXNDOFhkdkdxZEJ6bFBSXzVHSGpYLWdCak52TU1fVFRRblBoUWc5REw4Q0RsLVEtaHYxNTc2dTVoRQ?oc=5"
-  },
-  {
-   "title": "Serena Williams Warns Fans About Artificial Intelligence Plans After Facing Backlash",
-   "source": "AOL.com",
+   "title": "Palantir CEO Warns AI Wealth Gap Could Trigger Public Backlash",
+   "source": "cwibc.co.id",
    "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORHltYk11aURRdTQ1Z3ZPRDc5NmRvV0N3TTJSUHVYd0NzU0xQZURNMVFxTjVpWkdab2NzdXdEWmlIOEdBSkV2dlV6SVVfV0ZWVVM4R2JDdVVaQllIOWNfSUpOWmdVY0stMjVseC1wTlM3WUVPdjFoWG4tMjZVNXJmM2lQWndybjlT?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUXRxY3F1cVFHSUlNMGdIMjA2eW45NS1oUFl0VUJrTkR3U0w4b0RISXVfZmFpMjBodVpFMkpuS0dmRnY4cThmX0hEWjBXODBmMWRyeV9Zdy0?oc=5"
   },
   {
-   "title": "Trump to sign AI chip export ban despite his fears of renewed trade war with China",
-   "source": "Washington Times",
+   "title": "Palantir CEO Warns AI Wealth Gap Could Trigger Backlash",
+   "source": "bsinews.id",
    "score": 6,
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEdvanBFaTFSTjZOQ1pwajVZMkJYTjRtMXl4Tk44YUNHRVJwYnVfNzVLQ0dncTMwaU81VmNKWFRBd2JEWUVaSVRROWlkY0pVMi04SFhtVWFkVko4WXJrMk5SSlZGOXRWYVp0eWd5Wml0NWZzWUdOQ1pWR3hNWlhJWXFRY0tzNldUZUt2aW90dVVNVElpZlNldFpLT2Y3eDJuOWxhcDFTUU5nLThKX2g0TUlBNHRUWUpm?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RcmFOQURNTHZMX213YzlvYTlhRjRveGFkM0o3UDZmMElmWWQzTlZ3RFNtTlIzNVVWdkhQRlZVMjFJN0kzRXBYaTJoSlBiNkNQUW9FSHltZGxOR0JLRTRoRy1n?oc=5"
   },
   {
-   "title": "UAE warns AI-enabled fraud can lead to Dhs 1 million fine and jail",
-   "source": "Gulf Today",
+   "title": "Four US States Use Elon Musk and Mark Zuckerberg's Own AI Warnings in Lawsuit Against Nine Tech Companies",
+   "source": "International Business Times UK",
    "score": 5,
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdTJaRlhHYWYtcUw4NW13akowaHdnam5ZalU1ZW9Oc3BQalRKUXJuWkVpWC1HREs2VkdjSEVsQUdmZ3VxMWlvQWZ5VlZHanFrUjdzNGZoUk9pY0hqZ1RzNWhORGxMSmlDU29xd1dZVGRwUHdibmNSUWFKblNHM0RXNElkU282dkRnZkN5bllJbUJOYmc2UHpoR1psbWxaTHdkdmJBUXN2aldfMDQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlIyaDNLS3RDLW9pSEZMNTV3LUxYamN0Njh2cjNON25UYlpBdmpSM3hjd1N0Z2xrelRaLVh5RExScjJTSkZWekFhTkVDWFBjd3FnbnJHa2t4NXZlTGNFWFFaaUMtcTE3ZWxOTFVfS0pfd0lDRldueHV1dzRtMWU0N0pqdw?oc=5"
   },
   {
-   "title": "Apple's $599 MacBook Neo, iPhone Duo and GTA 6 vs. Jensen Huang's Nvidia scandal and Meta's 'pervert glasses' \u2014 the 25 best and worst tech moments of 2026",
-   "source": "Tom's Guide",
+   "title": "NVIDIA rival sued after 'world's largest chip' wears out faster than claimed | 'This artificially inflated profit margins' | Inshorts",
+   "source": "Inshorts",
    "score": 5,
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMGxUa01PUENPQWZlaTBfeG5VYTQ1NDZFQkxjanpFcmxqNWRudGFVVnBaWHVmYlFWT2I5V1lYRkNscnNyNUlCMXk1Zm1QMXhNNUNySkN0amR0WlBoelRTcmNKLVBFYnNmVmR2NjlvVEJJREN6eWZfcWtqTUVGclhsMkgtSlVZekEySWhhejItVFFqRUpHMGhDNkN3enBVWF9DWFdYbE52dXd4NDhZMkpqTldFdmJjY0gyWUdlZlZFSDFuUkt2Ui1nQTBjZDB4UDEtOVlXcUc2LUxtRVVqQ0dzWQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ1BmZnM5X1dUOUZ1RHBINFBFSG5nTzJ1VFh4dkVPWHVIaG11WWdINlRORmpPeExHZDV5ejZpTnowWHdHT1kxT1JGTFRsS1F4b3FVOGc1bFI4VnVINTVfQVYxekp6QkwyeDVXUlc4bFUtZFhVSGczLVROZTB2MzBLR2k5SDd5U0NyRkxuVFc2dHFsQXltYXJnQVkwYVpOcWMyX0FnbHMtQUdHWFkwWFRWNlY5M0VVR0kzZGxj0gHAAUFVX3lxTFB1YTBMeVBEcmo1NXRoeS1kZE1sdkR2OUlYejU1cmhUVV90QjMwY2V2LXVRejNUZmZNQUROY3R2YVVOcDQtc3dJdnpoWWpVcjROZFNsYVZOc1NBR19NNVEwQVJNR0I5UnMwUkN5T3NUaUN6MUdJeWE5XzJwaXkyc2htU2x5X3FIeEk2ZkRHZFJFMnlaVEhueGtBOUhEWXE2UFFqdGx0THB1WlN0WDUzcFJpaGVEbC16bXRyWThLRkhwVQ?oc=5"
+  },
+  {
+   "title": "Nvidia Rival Cerebras Sued as Investors Question Durability of Its AI Processors",
+   "source": "The 420.in",
+   "score": 5,
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tLUplUXZxalcxLTNTVFhSQlc4bnF2QUJtMGRVdWkyanZOaUdFem5TMTYzTGU5RTE3YzF5bzVMc1RhZldxWXJydGpXaTlsa0ZPMW9FNXpOc3A4MWZnRVdvbEplalRIbkxnNGMzTHdn?oc=5"
   }
  ]
 }
